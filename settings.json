@@ -3,12 +3,12 @@
   "bot-account": {
     "username": "ACAD-C",
     "password": "",
-    "type": "mojang"
+    "type": "offline"
   },
   "server": {
     "ip": "ACAD-C.aternos.me",
     "port": 51383,
-    "version": "1.26.23",
+    "version": "",
     "try-creative": false
   },
   "position": {
