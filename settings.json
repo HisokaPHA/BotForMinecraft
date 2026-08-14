@@ -1,14 +1,14 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "YourBotUsername",
+    "username": "ACAD-C",
     "password": "",
-    "type": "offline"
+    "type": "mojang"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
-    "version": "",
+    "ip": "ACAD-C.aternos.me",
+    "port": 51383,
+    "version": "1.26.2",
     "try-creative": false
   },
   "position": {
